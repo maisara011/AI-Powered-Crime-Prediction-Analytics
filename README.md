@@ -66,7 +66,7 @@ The platform combines AI-based prediction with analytics, forecasting, and area-
 
 ---
 
-🧠 Machine Learning Approach
+## 🧠 Machine Learning Approach
 
 - Data Collection
 - Data Preprocessing
@@ -77,7 +77,7 @@ The platform combines AI-based prediction with analytics, forecasting, and area-
 - Crime Trend Forecasting
 - Area-Level Risk Classification
 
-📊 Project Modules
+## 📊 Project Modules
 
 1. Admin Module
 2. Crime Data Management
@@ -87,7 +87,7 @@ The platform combines AI-based prediction with analytics, forecasting, and area-
 6. Interactive Dashboard
 7. Report Generation
 
-📂 Project Structure
+## 📂 Project Structure
 
 AI-Crime-Prediction/
 │
@@ -109,14 +109,14 @@ AI-Crime-Prediction/
 ├── README.md
 └── .gitignore
 
-📁 Dataset
+## 📁 Dataset
 
 The project uses publicly available historical crime statistics from reliable sources such as:
 
 - National Crime Records Bureau (NCRB)
 - Government Open Data Platform
 
-⚙️ Installation & Setup
+## ⚙️ Installation & Setup
 
 1. Clone the Repository
 
@@ -142,27 +142,22 @@ pip install -r requirements.txt
 
 python app.py
 
-🔍 Expected Outcome
+## 🔍 Expected Outcome
 
 An intelligent web-based platform that provides historical crime analysis, area-level crime trend forecasting, risk analytics, and interactive visualizations to support data-driven insights.
 
-🔐 Responsible AI
+## 🔐 Responsible AI
 
 - Uses aggregated historical crime statistics.
 - Does not predict criminality of individuals.
 - Predictions are exploratory estimates, not guarantees.
 - Does not replace official law-enforcement decisions.
 
-🚧 Project Status
+## 🚧 Project Status
 
 Currently in Development
 
-👩‍💻 Developer
 
-Maisara Afra S.
-
-GitHub: "@maisara011" (https://github.com/maisara011)
-
-📜 License
+## 📜 License
 
 This project is developed for academic and educational purposes.
