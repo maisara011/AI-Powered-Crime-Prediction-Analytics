@@ -1,68 +1,75 @@
-#AI-Powered Crime Prediction & Analytics Platform
+# 🛡️ AI Crime Intelligence Portal
+## AI-Powered Crime Prediction & Analytics Platform
 
-An Intelligent Machine Learning-Based Crime Analytics System
+Interactive Flask application for predicting crime trends, forecasting future crime levels, visualizing crime statistics, and analyzing historical NCRB data using Machine Learning.
 
-📌 About The Project
+---
 
-The AI-Powered Crime Prediction & Analytics Platform is a web-based application designed to analyse historical crime data, identify crime patterns, forecast area-level crime trends, and visualize crime statistics through an interactive dashboard.
+## 🌐 Live Demo
+https://ai-crime-prediction-analytics.streamlit.app/
 
-The system uses Machine Learning and Data Analytics techniques to transform historical crime records into meaningful insights.
+## 💻 GitHub Repository
+https://github.com/maisara011/AI-Powered-Crime-Prediction-Analytics
 
-##🎯 Objectives
+> An AI-powered web application that analyzes historical crime data, predicts future crime trends, and visualizes crime statistics through interactive dashboards and maps.
 
-- Analyse historical crime datasets.
-- Identify crime patterns across different geographical areas.
-- Examine crime trends over different time periods.
-- Forecast area-level crime trends using Machine Learning.
-- Classify geographical areas based on historical crime patterns.
-- Generate interactive crime analytics dashboards.
+`Python` `Flask` `Scikit-Learn` `Chart.js` `MySQL`
 
-#✨ Key Features
+---
 
-- Historical Crime Data Analysis
-- Crime Trend Identification
-- Machine Learning-Based Crime Forecasting
-- Area-Level Risk Analytics
-- Interactive Analytics Dashboard
-- Crime Statistics Visualization
-- Analytical Report Generation
+## 📸 Dashboard Preview
 
-#🛠️ Development Stack
+![Dashboard Preview](screenshots/dashboard.png)
 
-###Frontend
+---
 
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap 5
+## 🚀 Overview
 
-###Backend
+The **AI-Powered Crime Prediction & Analytics Platform** is a Machine Learning-powered web application that enables users to analyze historical NCRB crime data, predict future crime trends, and explore interactive visualizations through an intuitive dashboard.
 
-- Python
-- Flask
+The platform combines AI-based prediction with analytics, forecasting, and area-level risk analysis to provide meaningful crime insights for researchers, students, and decision-makers.
 
-###Machine Learning & Data Analytics
+---
 
-- Scikit-learn
-- Pandas
-- NumPy
+## ✨ Features
 
-###Data Visualization
+- 🔐 Secure Admin Login
+- 📊 Interactive Crime Dashboard
+- 🤖 AI Crime Prediction
+- 📈 Crime Forecasting
+- 📉 Crime Analytics
+- 📍 Area-Level Risk Analysis
+- 📂 Crime Data Management
+- 💾 Download Analytical Reports
+- 🎨 Modern Responsive UI
+- 📊 Interactive Charts & Graphs
 
-- Chart.js
-- Matplotlib
-- Seaborn
+---
 
-Database
+## 🧠 Machine Learning Workflow
 
-- MySQL
+- Data Collection
+- Data Cleaning
+- Feature Engineering
+- Model Training
+- Model Evaluation
+- Prediction
+- Interactive Visualization
 
-Development Tools
+---
 
-- Visual Studio Code
-- Git
-- GitHub
-- Joblib
+## 🚀 Tech Stack
+
+| Category | Technologies |
+| :--- | :--- |
+| **Frontend** | HTML5, CSS3, JavaScript, Bootstrap 5 |
+| **Backend** | Python, Flask |
+| **ML** | Scikit-Learn, Pandas, NumPy, Joblib |
+| **Data** | Pandas, NumPy, MySQL |
+| **Visualization** | Chart.js, Matplotlib, Seaborn |
+| **Tools** | VS Code, Git, GitHub |
+
+---
 
 🧠 Machine Learning Approach
 
