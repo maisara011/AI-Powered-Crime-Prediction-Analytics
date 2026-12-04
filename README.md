@@ -5,8 +5,7 @@ Interactive Flask application for predicting crime trends, forecasting future cr
 
 ---
 
-## 🌐 Live Demo
-https://ai-crime-prediction-analytics.streamlit.app/
+
 
 ## 💻 GitHub Repository
 https://github.com/maisara011/AI-Powered-Crime-Prediction-Analytics
@@ -17,11 +16,7 @@ https://github.com/maisara011/AI-Powered-Crime-Prediction-Analytics
 
 ---
 
-## 📸 Dashboard Preview
 
-![Dashboard Preview](screenshots/dashboard.png)
-
----
 
 ## 🚀 Overview
 
