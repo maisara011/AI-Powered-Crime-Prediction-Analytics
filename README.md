@@ -1,4 +1,4 @@
-AI-Powered Crime Prediction & Analytics Platform
+#AI-Powered Crime Prediction & Analytics Platform
 
 An Intelligent Machine Learning-Based Crime Analytics System
 
@@ -8,7 +8,7 @@ The AI-Powered Crime Prediction & Analytics Platform is a web-based application 
 
 The system uses Machine Learning and Data Analytics techniques to transform historical crime records into meaningful insights.
 
-🎯 Objectives
+##🎯 Objectives
 
 - Analyse historical crime datasets.
 - Identify crime patterns across different geographical areas.
@@ -17,7 +17,7 @@ The system uses Machine Learning and Data Analytics techniques to transform hist
 - Classify geographical areas based on historical crime patterns.
 - Generate interactive crime analytics dashboards.
 
-✨ Key Features
+#✨ Key Features
 
 - Historical Crime Data Analysis
 - Crime Trend Identification
@@ -27,27 +27,27 @@ The system uses Machine Learning and Data Analytics techniques to transform hist
 - Crime Statistics Visualization
 - Analytical Report Generation
 
-🛠️ Development Stack
+#🛠️ Development Stack
 
-Frontend
+###Frontend
 
 - HTML5
 - CSS3
 - JavaScript
 - Bootstrap 5
 
-Backend
+###Backend
 
 - Python
 - Flask
 
-Machine Learning & Data Analytics
+###Machine Learning & Data Analytics
 
 - Scikit-learn
 - Pandas
 - NumPy
 
-Data Visualization
+###Data Visualization
 
 - Chart.js
 - Matplotlib
