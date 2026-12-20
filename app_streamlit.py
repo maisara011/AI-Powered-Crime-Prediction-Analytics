@@ -12,21 +12,9 @@ from streamlit_folium import st_folium
 import branca.colormap as cm
 
 warnings.filterwarnings("ignore")
-with open("geoBoundaries-IND-ADM1.geojson", "r", encoding="utf-8") as f:
-    india_geo = json.load(f)
-
-
-import unicodedata
-
-for feature in india_geo["features"]:
-    props = feature.get("properties", {})
-    if "shapeName" in props:
-        props["shapeName"] = (
-            unicodedata.normalize("NFKD", props["shapeName"])
-            .encode("ascii", "ignore")
-            .decode("ascii")
-        )
-
+import requests
+url = "https://raw.githubusercontent.com/sanjanadwivedi/AI-Crime-Intelligence-Portal/main/AI-Crime-Intelligence-Portal/india_states.geojson"
+india_geo = requests.get(url).json()
 # ---------------------------------------------------
 # PAGE CONFIG (ONLY ONCE)
 # ---------------------------------------------------
