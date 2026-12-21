@@ -13,7 +13,7 @@ import branca.colormap as cm
 
 warnings.filterwarnings("ignore")
 import requests
-url = "https://raw.githubusercontent.com/codeforamerica/click_that_hood/master/public/data/india-states.geojson"
+url = "https://raw.githubusercontent.com/sanjanadwivedi/AI-Crime-Intelligence-Portal/main/AI-Crime-Intelligence-Portal/india_states.geojson"
 india_geo = requests.get(url).json()
 # ---------------------------------------------------
 # PAGE CONFIG (ONLY ONCE)
