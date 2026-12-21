@@ -1,9 +1,20 @@
-# 🛡️ AI Crime Intelligence Portal
-## AI-Powered Crime Prediction & Analytics Platform
+# AI CrimeVision – AI Crime Prediction & Safety Analytics
 
-Interactive Flask application for predicting crime trends, forecasting future crime levels, visualizing crime statistics, and analyzing historical NCRB data using Machine Learning.
+![Python](https://img.shields.io/badge/Python-3.9+-blue)
+![AI](https://img.shields.io/badge/AI-Machine_Learning-green)
+![ML](https://img.shields.io/badge/ML-Scikit_Learn-orange)
+![Status](https://img.shields.io/badge/Status-Active-success)
+![License](https://img.shields.io/badge/License-MIT-lightgrey)
+![Deployment](https://img.shields.io/badge/Deployed-Streamlit-red)
 
 ---
+
+## 🔗 Live Demo
+👉 **https://ai-crimevision.streamlit.app/**
+
+---
+
+
 
 
 
